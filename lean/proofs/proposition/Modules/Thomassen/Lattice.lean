@@ -3,6 +3,9 @@ Left to Solve (https://lefttosolve.com)
 Copyright 2026 Guillaume Baud and the Left to Solve contributors.
 -- Credit: @Qwert-ly
 https://github.com/jtraverso/grotzsch-ore
+Copyright (c) 2026 Juan Pablo Traverso Gianini. All rights reserved.
+Adapted connectivity and cycle counting lemmas from LeanPool.K5MinorFreeChoosability
+Planar/Examples.lean and Planar/FaceApex.lean via the credited grid proof.
 Apache-2.0. See LICENSE at the repository root.
 Modified for the frozen drawing and the current planar embedding library.
 -/
