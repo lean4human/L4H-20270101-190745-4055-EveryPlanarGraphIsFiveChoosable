@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Shared endpoints remain allowed because the disjointness conditions are tested on open interiors.",
+      "clause": "plane",
+      "conclusion": "This drawing gives a plane embedding whose edges meet only at shared endpoints.",
+      "definitions": "Distinct vertex positions and continuous injective arcs specify a planar drawing with the displayed endpoints.",
+      "dependencies": "Each undirected edge can use either of its supplied oriented arcs when checking the drawing.",
+      "hypotheses": "Each edge interior misses all vertices and distinct unordered edges have disjoint interiors.",
+      "nonvacuity": "A four-cycle admits the drawing by four straight edges of a square.",
+      "quantifiers": "This target quantifies over every finite simple planar graph.",
+      "scope_and_credit": "All four theorem types and the conjecture are about planar graphs in the fixed article.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "List sizes are exact, and larger lists may be reduced independently to subsets of the required size.",
+      "clause": "bound",
+      "conclusion": "The witness chooses a member of the local list at every original vertex.",
+      "definitions": "Finite sets of natural numbers represent lists of exactly 5 distinct colors.",
+      "dependencies": "Relabeling the finite union of available colors by natural numbers preserves equality and coloring constraints.",
+      "hypotheses": "All list sizes are checked separately at their corresponding vertices.",
+      "nonvacuity": "A vertex with no neighbors can be assigned any color appearing in its nonempty list.",
+      "quantifiers": "Every list assignment of the stated size is quantified before choosing a coloring.",
+      "scope_and_credit": "The local-list bound is the one stated for Thomassen’s theorem in the source.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "2af237385a34d023c4f9a53bef6c9a2dd6684e5b999a70b24ec6a3be03d0203e",
+  "repository": "lean4human/L4H-20270101-190745-4055-EveryPlanarGraphIsFiveChoosable",
+  "reviewer_operation": "site-review-I3dbwtqx0gTFT2CZIhbWPAx5VXxRuR6Fhismu9Mfw_M",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The first discussion paragraph attributes five-choosability to Thomassen. Page one of the later restatement distinguishes this assertion from acyclic list coloring. The clause audit retains the planar domain, the relevant quantifier order, the coloring restrictions and the original palette or list bound.",
+  "source_digest": "8d3aa5bdc173788e820a23299540d27f17397b5b0910b7595c5df294e73868ef",
+  "target_id": "proposition"
+}
