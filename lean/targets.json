@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20270101-190745-4055-EveryPlanarGraphIsFiveChoosable",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "3cf4c330d7d67a7f02ae1c63994cda0d3286937c144256b14608afff8aabd339",
+      "source": {
+        "revision": "943e3b5db8b038b53c3829f7a5ba071f24290dad",
+        "path": "README.md",
+        "sha256": "8d3aa5bdc173788e820a23299540d27f17397b5b0910b7595c5df294e73868ef",
+        "authors": [
+          "Carsten Thomassen"
+        ],
+        "locator": "Open Problem Garden 46940, first discussion paragraph, Thomassen’s theorem",
+        "prior_credit": "The Garden cites the planar list coloring theorem of Carsten Thomassen. Postle, Smith-Roberge and Vicenzo recall it on page one."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every finite simple planar graph and every assignment of five distinct available colors per vertex, there exists a proper vertex coloring choosing a color from each vertex’s list.",
+          "title": "Thomassen’s planar five-choosability theorem",
+          "value": "This handles arbitrary lists of size five when cycles may be bicolored."
+        },
+        "zh": {
+          "statement": "对任意有限简单平面图，给每个顶点任意指定五种不同的可选颜色，总能从各自的列表中各选一种颜色，使相邻顶点颜色不同。",
+          "title": "Thomassen 的平面图五可选性定理",
+          "value": "允许出现双色圈时，任意五元列表都足够。"
+        }
+      }
+    }
+  }
 }
