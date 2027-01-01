@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "3cf4c330d7d67a7f02ae1c63994cda0d3286937c144256b14608afff8aabd339",
-      "source": {
-        "revision": "943e3b5db8b038b53c3829f7a5ba071f24290dad",
-        "path": "README.md",
-        "sha256": "8d3aa5bdc173788e820a23299540d27f17397b5b0910b7595c5df294e73868ef",
-        "authors": [
-          "Carsten Thomassen"
-        ],
-        "locator": "Open Problem Garden 46940, first discussion paragraph, Thomassen’s theorem",
-        "prior_credit": "The Garden cites the planar list coloring theorem of Carsten Thomassen. Postle, Smith-Roberge and Vicenzo recall it on page one."
-      },
       "reading": {
         "en": {
           "statement": "For every finite simple planar graph and every assignment of five distinct available colors per vertex, there exists a proper vertex coloring choosing a color from each vertex’s list.",
@@ -35,7 +23,43 @@
           "title": "Thomassen 的平面图五可选性定理",
           "value": "允许出现双色圈时，任意五元列表都足够。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The empty graph has the empty coloring. Isolated vertices may take any allowed color. Forests have no cycle condition to check.",
+        "correspondence": {
+          "conclusion": "This handles arbitrary lists of size five when cycles may be bicolored.",
+          "correspondence": "Arcs are indexed by ordered pairs. Either direction gives a drawing of each undirected edge, and the intersection condition applies to distinct undirected edges. Only finitely many colors occur in lists on a finite graph, so natural numbers suffice as labels. Exact list size gives the same condition as a lower bound on size by restricting larger lists. This target only requires properness.",
+          "definitions": "Graphs are finite, undirected and simple. A planar drawing has distinct vertex points and simple edge arcs whose interiors meet no vertex or other edge. Adjacent vertices must receive different colors. Lists are sets of distinct colors. Different vertices may have different lists.",
+          "hypotheses": "All finite simple planar graphs, including disconnected graphs.",
+          "reviewer": "site-review-I3dbwtqx0gTFT2CZIhbWPAx5VXxRuR6Fhismu9Mfw_M",
+          "scope": "The empty graph has the empty coloring. Isolated vertices may take any allowed color. Forests have no cycle condition to check.",
+          "source_statement": "For every finite simple planar graph and every assignment of five distinct available colors per vertex, there exists a proper vertex coloring choosing a color from each vertex’s list."
+        },
+        "dependencies": "SimpleGraph, finite vertex types, continuous injective arcs in the real plane, and natural number color labels.",
+        "domains": "All finite simple planar graphs, including disconnected graphs.",
+        "evidence": {
+          "audit_sha256": "828d056c19f996d2bae7205ed7e10a91b718701f260d09a0500aca305c13239b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "2af237385a34d023c4f9a53bef6c9a2dd6684e5b999a70b24ec6a3be03d0203e"
+        },
+        "nonvacuity": "A single edge admits a drawing by a line segment. Its two vertices can receive distinct colors even if their lists coincide.",
+        "preparer": "site-publication-943e3b5db8b038b53c3829f7a5ba071f24290dad",
+        "reviewer": "site-review-I3dbwtqx0gTFT2CZIhbWPAx5VXxRuR6Fhismu9Mfw_M",
+        "source_sha256": "8d3aa5bdc173788e820a23299540d27f17397b5b0910b7595c5df294e73868ef",
+        "target_digest": "3cf4c330d7d67a7f02ae1c63994cda0d3286937c144256b14608afff8aabd339"
+      },
+      "source": {
+        "authors": [
+          "Carsten Thomassen"
+        ],
+        "locator": "Open Problem Garden 46940, first discussion paragraph, Thomassen’s theorem",
+        "path": "README.md",
+        "prior_credit": "The Garden cites the planar list coloring theorem of Carsten Thomassen. Postle, Smith-Roberge and Vicenzo recall it on page one.",
+        "revision": "943e3b5db8b038b53c3829f7a5ba071f24290dad",
+        "sha256": "8d3aa5bdc173788e820a23299540d27f17397b5b0910b7595c5df294e73868ef"
+      },
+      "state": "ready",
+      "target_digest": "3cf4c330d7d67a7f02ae1c63994cda0d3286937c144256b14608afff8aabd339"
     }
   }
 }
